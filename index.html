@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Architecture Firm — Designing Spaces. Defining Experiences.</title>
+  <meta name="description"
+    content="Architecture Firm is a fictional contemporary architectural consultancy based in India specializing in residential, commercial, industrial, and interior architecture." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- Section 1: Hero Section -->
+    <section class="hero" aria-label="Hero Banner">
+      <div class="media-frame hero__media">
+        <img src="assets/images/hero-architecture.jpg"
+          alt="Modern Indian residential architecture surrounded by lush tropical landscaping" />
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__content" data-reveal>
+          <span class="eyebrow eyebrow--light">Architectural Consultancy · India</span>
+          <h1>Designing Spaces. Defining Experiences.</h1>
+          <p class="hero__subtitle">
+            Thoughtful architecture that brings creativity, functionality, and timeless design together.
+          </p>
+          <div class="btn-group">
+            <a href="projects.html" class="btn btn--secondary">Explore Projects</a>
+            <a href="services.html" class="btn btn--outline-light">Our Services</a>
+          </div>
+
+          <div class="hero__meta-bar" aria-label="Studio Highlights (Demo)">
+            <div class="hero__meta-item">
+              <strong>Residential</strong>
+              <span>Courtyard Villas &amp; Estates</span>
+            </div>
+            <div class="hero__meta-item">
+              <strong>Commercial</strong>
+              <span>Workplaces &amp; Civic Plazas</span>
+            </div>
+            <div class="hero__meta-item">
+              <strong>Industrial</strong>
+              <span>R&amp;D &amp; Clean Campuses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Architecture Firm -->
+    <section class="section" id="about-preview">
+      <div class="container">
+        <div class="split-grid">
+          <div class="asym-media" data-reveal>
+            <div class="media-frame asym-media__main">
+              <img src="assets/images/architecture-about.jpg"
+                alt="Sunlit architectural studio atrium with warm concrete walls and indoor courtyard foliage"
+                loading="lazy" />
+            </div>
+            <div class="asym-media__badge">
+              <strong>16+ Years</strong>
+              <span>Illustrative Studio Experience (Demo Figure)</span>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <span class="eyebrow">About Architecture Firm</span>
+            <h2 style="margin-bottom: 18px;">Grounded in Climate, Crafted for Longevity</h2>
+            <p style="margin-bottom: 16px; font-size: 1.04rem;">
+              Architecture Firm is a fictional multidisciplinary architectural studio based in India, dedicated to
+              creating calm, enduring environments across residential, commercial, industrial, and institutional scales.
+            </p>
+            <p style="margin-bottom: 16px;">
+              Our practice pairs warm concrete, natural local stone, and timber with responsive tropical
+              planning—shaping spaces that breathe with daylight, monsoon air, and everyday human ritual.
+            </p>
+
+            <div class="philosophy-list">
+              <div class="philosophy-item">
+                <h3>Design Philosophy</h3>
+                <p>Restrained geometry, tactile honesty in materials, and deep respect for site topography.</p>
+              </div>
+              <div class="philosophy-item">
+                <h3>Architectural Approach</h3>
+                <p>Context-first spatial planning balancing passive cooling, daylighting, and structural clarity.</p>
+              </div>
+              <div class="philosophy-item">
+                <h3>Professional Values</h3>
+                <p>Transparent documentation, disciplined execution, and collaborative client partnerships.</p>
+              </div>
+              <div class="philosophy-item">
+                <h3>Regional Sensitivity</h3>
+                <p>Tailored responses for India’s diverse coastal, plateau, and urban microclimates.</p>
+              </div>
+            </div>
+
+            <div class="btn-group">
+              <a href="about.html" class="btn btn--primary">Discover Our Studio</a>
+              <a href="process.html" class="btn btn--outline">View Design Process</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Expertise (8 Service Cards) -->
+    <section class="section section--alt" id="expertise">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Our Expertise</span>
+            <h2>Comprehensive Architectural Disciplines</h2>
+            <p>From early site feasibility and architectural planning to bespoke interiors and 3D visualization, every
+              discipline works under one integrated vision.</p>
+          </div>
+          <a href="services.html" class="btn btn--outline">Explore All Services</a>
+        </div>
+
+        <div class="services-grid" id="home-services-grid">
+          <!-- Populated cleanly via assets/js/main.js with 8 interactive service cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Featured Projects -->
+    <section class="section" id="featured-projects">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Featured Projects</span>
+            <h2>Selected Fictional Works Across India</h2>
+            <p>Explore illustrative commissions spanning modern villas, luxury residences, commercial landmarks, office
+              spaces, industrial R&amp;D campuses, and institutional buildings.</p>
+          </div>
+          <a href="projects.html" class="btn btn--primary">View All Projects</a>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter Featured Projects by Category">
+          <button type="button" class="filter-btn is-active" data-filter-category="All">All Categories</button>
+          <button type="button" class="filter-btn" data-filter-category="Modern Villas">Modern Villas</button>
+          <button type="button" class="filter-btn" data-filter-category="Luxury Residences">Luxury Residences</button>
+          <button type="button" class="filter-btn" data-filter-category="Commercial Buildings">Commercial
+            Buildings</button>
+          <button type="button" class="filter-btn" data-filter-category="Office Spaces">Office Spaces</button>
+          <button type="button" class="filter-btn" data-filter-category="Industrial Buildings">Industrial
+            Buildings</button>
+          <button type="button" class="filter-btn" data-filter-category="Institutional Buildings">Institutional
+            Buildings</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid-mount">
+          <!-- Populated dynamically via assets/js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Our Design Process -->
+    <section class="section section--white" id="design-process">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Our Design Process</span>
+          <h2>Five Measured Phases From Brief to Built Reality</h2>
+          <p>Every architectural commission follows a clear, milestone-driven methodology so ideas evolve seamlessly
+            into precise construction documentation.</p>
+        </div>
+
+        <div class="process-timeline">
+          <article class="process-step" data-reveal>
+            <span class="process-step__num">01</span>
+            <h3>Understanding Requirements</h3>
+            <p>Deep-dive workshops covering lifestyle or operational goals, site surveys, sun-path studies, and budget
+              frameworks.</p>
+          </article>
+
+          <article class="process-step" data-reveal>
+            <span class="process-step__num">02</span>
+            <h3>Concept Development</h3>
+            <p>Exploratory massing models, courtyard zoning, circulation diagrams, and preliminary material palettes.
+            </p>
+          </article>
+
+          <article class="process-step" data-reveal>
+            <span class="process-step__num">03</span>
+            <h3>Architectural Planning</h3>
+            <p>Detailed floorplans, structural grid coordination, MEP integration, and statutory municipal drawing
+              packages.</p>
+          </article>
+
+          <article class="process-step" data-reveal>
+            <span class="process-step__num">04</span>
+            <h3>Design Visualization</h3>
+            <p>Photorealistic 3D views, daylight simulations, and tactile stone-and-timber sample boards for confident
+              approvals.</p>
+          </article>
+
+          <article class="process-step" data-reveal>
+            <span class="process-step__num">05</span>
+            <h3>Final Documentation</h3>
+            <p>Comprehensive Good-for-Construction drawings, joinery details, BOQ schedules, and periodic site reviews.
+            </p>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 38px;" data-reveal>
+          <a href="process.html" class="btn btn--outline">Explore Full Process &amp; Deliverables</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Architectural Approach -->
+    <section class="section" id="approach">
+      <div class="container">
+        <div class="split-grid split-grid--reverse">
+          <div data-reveal>
+            <span class="eyebrow">Architectural Approach</span>
+            <h2 style="margin-bottom: 14px;">Clarity in Form, Rigor in Performance</h2>
+            <p>Great architecture balances quiet visual poise with everyday usability. Four core pillars anchor every
+              drawing we produce.</p>
+
+            <div class="approach-pillars">
+              <div class="approach-pillar">
+                <span class="approach-pillar__num">01</span>
+                <div>
+                  <h3>Functional Design</h3>
+                  <p>Intuitive spatial sequencing, generous storage, and effortless day-to-day movement tailored to
+                    occupants.</p>
+                </div>
+              </div>
+              <div class="approach-pillar">
+                <span class="approach-pillar__num">02</span>
+                <div>
+                  <h3>Modern Aesthetics</h3>
+                  <p>Crisp horizontal planes, honest exposed concrete, warm timber accents, and calm proportioning.</p>
+                </div>
+              </div>
+              <div class="approach-pillar">
+                <span class="approach-pillar__num">03</span>
+                <div>
+                  <h3>Space Optimization</h3>
+                  <p>Eliminating dead corridors in favor of sunlit multi-purpose courts, double-height volumes, and
+                    flexible grids.</p>
+                </div>
+              </div>
+              <div class="approach-pillar">
+                <span class="approach-pillar__num">04</span>
+                <div>
+                  <h3>Sustainable Thinking</h3>
+                  <p>Deep shading overhangs, rainwater harvesting, cross-ventilation, and regionally sourced natural
+                    finishes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="asym-media" data-reveal>
+            <div class="media-frame asym-media__main">
+              <img src="assets/images/sustainable-architecture.jpg"
+                alt="Passive-cooling sustainable architectural pavilion with green roof terraces and warm concrete walls"
+                loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Numbers and Achievements (Clearly Demo Statistics) -->
+    <section class="section section--forest" id="achievements">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow eyebrow--light">Numbers &amp; Achievements</span>
+            <h2>Illustrative Practice Snapshot</h2>
+            <p>The figures below are fictional demo statistics created to illustrate the scale of a mature architectural
+              practice.</p>
+          </div>
+          <span class="demo-badge">Illustrative Demo Statistics</span>
+        </div>
+
+        <div class="stats-banner">
+          <div class="stat-card" data-reveal>
+            <span class="stat-card__value" data-count-to="145" data-count-suffix="+">145+</span>
+            <span class="stat-card__label">Projects Designed</span>
+            <span class="stat-card__note">Demo Statistic</span>
+          </div>
+          <div class="stat-card" data-reveal>
+            <span class="stat-card__value" data-count-to="8" data-count-suffix="">8</span>
+            <span class="stat-card__label">Design Categories</span>
+            <span class="stat-card__note">Demo Statistic</span>
+          </div>
+          <div class="stat-card" data-reveal>
+            <span class="stat-card__value" data-count-to="16" data-count-suffix="+">16+</span>
+            <span class="stat-card__label">Years of Experience</span>
+            <span class="stat-card__note">Demo Statistic</span>
+          </div>
+          <div class="stat-card" data-reveal>
+            <span class="stat-card__value" data-count-to="98" data-count-suffix="+">98+</span>
+            <span class="stat-card__label">Client Collaborations</span>
+            <span class="stat-card__note">Demo Statistic</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Testimonials -->
+    <section class="section section--alt" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Client Perspectives (Demo)</span>
+          <h2>Words From Fictional Collaborators</h2>
+          <p>Illustrative testimonials reflecting the collaborative spirit across residential, commercial, and
+            industrial commissions.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card" data-reveal>
+            <div>
+              <div class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="testimonial-card__text">Architecture Firm transformed our narrow urban plot into a serene
+                courtyard home filled with morning light and breeze. Every material decision felt intentional and
+                grounded.</p>
+            </div>
+            <div class="testimonial-card__author">
+              <strong>Raghavendra &amp; Meera Nair</strong>
+              <span>Fictional Homeowners · Bengaluru (Demo)</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card" data-reveal>
+            <div>
+              <div class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="testimonial-card__text">From initial zoning studies to final working drawings, their discipline
+                and clarity kept our 64,000 sq. ft. commercial project on track while elevating the tenant experience.
+              </p>
+            </div>
+            <div class="testimonial-card__author">
+              <strong>Vikramaditya Deshmukh</strong>
+              <span>Director · Fictional Commercial Holdings, Mumbai (Demo)</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card" data-reveal>
+            <div>
+              <div class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="testimonial-card__text">Rarely do you find an architectural practice that treats an industrial
+                R&amp;D campus with the same spatial care as a luxury residence. Our engineering teams love working
+                here.</p>
+            </div>
+            <div class="testimonial-card__author">
+              <strong>Ananya Kulkarni</strong>
+              <span>VP Operations · Fictional Engineering Group, Pune (Demo)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Contact CTA -->
+    <section class="section section--tight" id="contact-cta">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div class="cta-band__copy">
+            <span class="eyebrow eyebrow--light">Start a Conversation</span>
+            <h2>Have a Vision for Your Next Space?</h2>
+            <p>Share your site details, program requirements, or project timeline with our fictional studio team to
+              explore possibilities.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a href="contact.html" class="btn btn--secondary">Discuss Your Project</a>
+            <a href="projects.html" class="btn btn--outline-light">Browse Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: FAQ -->
+    <section class="section" id="faq-preview">
+      <div class="container container--narrow">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2>Common Project &amp; Process Questions</h2>
+          <p>Quick answers about working with Architecture Firm. Visit our full FAQ page for detailed guidance.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open" data-reveal>
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What types of architectural projects does Architecture Firm undertake?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <div class="faq-panel__content">
+                  Architecture Firm handles end-to-end design across custom villas, luxury residences, commercial
+                  buildings, corporate offices, industrial R&amp;D campuses, institutional structures, and cohesive
+                  interior and landscape architecture across India.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How does your 5-stage architectural design process work?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <div class="faq-panel__content">
+                  We work sequentially through Understanding Requirements, Concept Development, Architectural Planning,
+                  3D Design Visualization, and Final Construction Documentation so every decision is transparent before
+                  site execution begins.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can modern concrete architecture stay cool in warm Indian climates?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <div class="faq-panel__content">
+                  Yes. We pair deep cantilevered overhangs, breathable timber or stone jaali screens, insulated wall
+                  assemblies, and central courtyard cross-ventilation to significantly cut passive solar heat gain.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you integrate Vastu principles without compromising contemporary aesthetics?</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <div class="faq-panel__content">
+                  Absolutely. Solar orientation, natural daylighting, and Vastu spatial zoning often align naturally,
+                  allowing clean modern proportions alongside traditional directional preferences.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 32px;">
+          <a href="faq.html" class="btn btn--outline">View All Frequently Asked Questions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 11: Footer -->
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/projects-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
